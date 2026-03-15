@@ -36,3 +36,9 @@ Narzędzie desktopowe do automatycznej konwersji faktur elektronicznych między 
 ---
 
 *Specjalizuję się w tworzeniu narzędzi które automatyzują żmudne, powtarzalne procesy w małych i średnich firmach handlowych.*
+
+---
+
+## 🤖 Jak pracuję
+
+Przy tworzeniu aplikacji korzystam z narzędzi AI (m.in. Claude) jako wsparcia w codziennej pracy — do szybszego pisania kodu, analizy problemów i generowania rozwiązań. Uważam że umiejętne korzystanie z AI to dziś kluczowa kompetencja każdego nowoczesnego developera.
